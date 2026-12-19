@@ -1,4 +1,4 @@
-# Raymi Vásquez Moreno
+![Raymi Vásquez Moreno | Explainable AI for machinery diagnostics](./research-banner.png)
 
 **Mechanical engineer · PhD candidate in Mechanical Engineering · Universidad de Chile**  
 Santiago, Chile · [ORCID](https://orcid.org/0009-0004-6028-1067) · [Google Scholar](https://scholar.google.com/citations?user=wBvHXeQAAAAJ) · [ResearcherID](https://www.webofscience.com/wos/author/record/IAQ-2308-2023) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=59260784700) · [LinkedIn](https://www.linkedin.com/in/raymi-v%C3%A1squez-6853021a)
@@ -11,9 +11,20 @@ I study how machine learning models can tell these effects apart. My work connec
 
 At Universidad de Chile, I work with Prof. Viviana Meruane on bearing fault diagnosis under changing operating conditions. I develop the **Explainable Cause–Context Disentanglement Network (XCDN)** to separate information about bearing damage from information about operating speed.
 
+![XCDN concept: the encoder separates bearing fault information from operating speed in a vibration signal.](./xcdn-concept.png)
+
 I compare convolutional networks and Transformers, test whether models generalize to speeds held out during training, and use feature attribution to trace predictions back to the vibration signal.
 
 **Interested in collaborating?** I welcome conversations about cross-domain evaluation, interpretable diagnostics and failure data from operating machinery. [Connect on LinkedIn](https://www.linkedin.com/in/raymi-v%C3%A1squez-6853021a).
+
+## Research toolkit
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" width="36" height="36"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="36" height="36"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="36" height="36"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="36" height="36"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" title="scikit-learn" width="36" height="36"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" title="Matplotlib" width="36" height="36"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter" width="36" height="36"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" width="36" height="36">
+
+**Modeling** · Python, PyTorch, scikit-learn  
+**Signal analysis** · NumPy, SciPy, pandas  
+**Interpretation** · SHAP, integrated gradients, Matplotlib  
+**Reproducibility** · Jupyter, Git
 
 ## Selected publications
 
@@ -41,3 +52,4 @@ I compare convolutional networks and Transformers, test whether models generaliz
 I teach predictive maintenance, reliability engineering and physical asset management at Universidad de Chile and Universidad Técnica Federico Santa María. My industrial work includes computer vision for conveyor belt inspection and foreign object detection in mineral streams.
 
 I use **Python** for signal processing, machine learning and deep learning. I also explore how **large language models and AI agents** can help engineers work with maintenance records and technical documentation.
+
